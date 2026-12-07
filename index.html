@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Blueprint — TypeScript</title>
+  <meta name="description" content="An interactive front-end course. TypeScript first, from zero to confident." />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" type="image/svg+xml" href="icons/icon.svg" />
+  <link rel="apple-touch-icon" href="icons/icon-180.png" />
+  <meta name="theme-color" content="#16181d" />
+  <meta name="apple-mobile-web-app-title" content="Blueprint" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@500;600;700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/codemirror.min.css" />
+  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css" />
+  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/bold/style.css" />
+  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/fill/style.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <script>
+    try { const t = JSON.parse(localStorage.getItem("blueprint") || localStorage.getItem("forgeweb") || "{}").theme; if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#/">
+      <span class="brand-mark">B</span>
+      <span class="brand-name">Blueprint</span>
+    </a>
+    <div class="top-crumb" id="crumb"></div>
+    <nav class="top-stats">
+      <span class="stat hide-sm" title="Days in a row"><i class="ph-fill ph-flame"></i><b id="streak">0</b></span>
+      <span class="stat" title="Experience points"><i class="ph-fill ph-lightning"></i><b id="xp">0</b><small>XP</small></span>
+      <span class="stat ts-status" id="tsStatus" title="The TypeScript compiler in your browser"><i class="ph-bold ph-cpu"></i><small id="tsStatusText">TS idle</small></span>
+      <button class="icon-btn" id="themeBtn" title="Light or dark"><i class="ph ph-moon"></i></button>
+    </nav>
+  </header>
+
+  <main id="app"></main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <div id="tip" class="type-tip" hidden></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/codemirror.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/mode/javascript/javascript.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/addon/edit/matchbrackets.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/addon/edit/closebrackets.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/addon/runmode/runmode.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/addon/comment/comment.min.js"></script>
+
+  <script src="js/util.js"></script>
+  <script src="js/course.js"></script>
+  <script src="js/modules/m00.js"></script>
+  <script src="js/modules/m01.js"></script>
+  <script src="js/modules/m02.js"></script>
+  <script src="js/modules/m03.js"></script>
+  <script src="js/modules/m04.js"></script>
+  <script src="js/modules/m05.js"></script>
+  <script src="js/projects/p1.js"></script>
+  <script src="js/refs.js"></script>
+
+  <script src="js/ts-engine.js"></script>
+  <script src="js/editor.js"></script>
+  <script src="js/widgets.js"></script>
+  <script src="js/steps.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

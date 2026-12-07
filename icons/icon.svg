@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#16181d"/>
+  <rect x="64" y="64" width="384" height="384" fill="none" stroke="#efede6" stroke-opacity="0.35" stroke-width="3"/>
+  <g stroke="#efede6" stroke-opacity="0.35" stroke-width="3">
+    <line x1="160" y1="64" x2="160" y2="84"/><line x1="256" y1="64" x2="256" y2="84"/><line x1="352" y1="64" x2="352" y2="84"/>
+    <line x1="160" y1="428" x2="160" y2="448"/><line x1="256" y1="428" x2="256" y2="448"/><line x1="352" y1="428" x2="352" y2="448"/>
+  </g>
+  <path d="M186 140 h86 c46 0 74 22 74 58 c0 25 -14 42 -36 50 c30 7 48 28 48 58 c0 41 -31 66 -82 66 h-90 z M228 176 v62 h40 c22 0 35 -11 35 -31 c0 -20 -13 -31 -35 -31 z M228 272 v68 h46 c25 0 39 -12 39 -34 c0 -22 -14 -34 -39 -34 z" fill="#efede6" fill-rule="evenodd"/>
+  <line x1="150" y1="392" x2="362" y2="392" stroke="#4a7ee0" stroke-width="6"/>
+  <line x1="150" y1="382" x2="150" y2="402" stroke="#4a7ee0" stroke-width="6"/>
+  <line x1="362" y1="382" x2="362" y2="402" stroke="#4a7ee0" stroke-width="6"/>
+</svg>
