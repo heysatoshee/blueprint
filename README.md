@@ -12,13 +12,25 @@ Next tracks: Modern React, Next.js, Modern CSS, Animation.
 - A one-page reference sheet per module
 - "Ask about this": copies the current step and your code as a prompt for Claude
 
-## Run it
+## Use it
+
+Live at **https://heysatoshee.github.io/blueprint/**
+
+Install it as an app:
+- **Chrome / Edge / Arc:** the install icon at the right of the address bar, or menu › *Cast, save and share* › *Install page as app*.
+- **Safari (macOS Sonoma or newer):** File › *Add to Dock*.
+
+Updates arrive by themselves: every push to `main` goes live in about a minute, and the app always checks for new files when it is online. It also opens offline.
+
+Progress is saved in your browser and survives updates. To move it to another browser or device, use **Back up progress** and **Restore** on the home page.
+
+## Run it locally
 
 ```bash
 python3 serve.py
 ```
 
-Then open http://localhost:8777. Progress is saved in your browser.
+Then open http://localhost:8777.
 
 The compiler lives in `vendor/typescript-5.9.3/` (Apache-2.0, © Microsoft), so the course works offline.
 Fonts, icons and the editor load from CDNs.
